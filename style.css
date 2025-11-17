@@ -1,0 +1,61 @@
+body{
+text-align: center;
+font-size: 25px;
+color: navy;
+cursor: url('cursor.png') 25 25, auto;
+margin: 20px;
+background-image: url('download1.png');
+background-repeat: repeat;
+}
+
+
+h1{
+background-color:pink;
+color: brown;
+font-size: 2em;
+text-decoration: underline;
+}
+
+
+p, ul, ol, table {
+line-height: 1.5;
+text-align:left;
+max-width: 700px;
+margin: 0 auto 1em auto;
+}
+
+
+ul, ol {
+padding-left: 200px;
+}
+
+
+table {
+color:white;
+background-color: #1b1b3b;
+width: 60%;
+box-shadow: -5px 5px 3px;
+}
+th, td {
+border: 1px solid #555;
+padding: 8px;
+}
+
+
+a {
+color: #ff6ec7;
+}
+
+
+a:hover {
+text-decoration: bold;
+text-shadow: 1px 1px 2px rgba(255,110,199,0.5);
+}
+
+
+img {
+border: 2px solid #ff00ff;
+border-radius: 8px;
+width: 200px;
+box-shadow: blue -5px 5px;
+}
